@@ -1,0 +1,24 @@
+Tableau de taille 50
+Tri Bulle: 0.000004 s
+Tri Bulle Opt: 0.000005 s
+Tri par Tas: 0.000002 s
+Tri rapide: 0.000002 s
+Tri par Distribution: 0.000002 s
+Tri Gnome: 0.000008 s
+
+Tableau de taille 100
+Tri Bulle: 0.000015 s
+Tri Bulle Opt: 0.000016 s
+Tri par Tas: 0.000005 s
+Tri rapide: 0.000003 s
+Tri par Distribution: 0.000004 s
+Tri Gnome: 0.000029 s
+
+Tableau de taille 200
+Tri Bulle: 0.000054 s
+Tri Bulle Opt: 0.000055 s
+Tri par Tas: 0.000013 s
+Tri rapide: 0.000008 s
+Tri par Distribution: 0.000007 s
+Tri Gnome: 0.000118 s
+
